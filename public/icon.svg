@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#1f353a" />
+      <stop offset="100%" stop-color="#0f171d" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae1a1" />
+      <stop offset="100%" stop-color="#c39749" />
+    </linearGradient>
+    <radialGradient id="core" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#e9fffc" />
+      <stop offset="45%" stop-color="#6ae8dc" />
+      <stop offset="100%" stop-color="#1c8b84" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="184" fill="none" stroke="url(#gold)" stroke-width="8" stroke-opacity="0.72" />
+  <circle cx="256" cy="256" r="148" fill="none" stroke="#e2be76" stroke-width="4" stroke-opacity="0.42" stroke-dasharray="14 18" />
+  <!-- Compass North/South/West/East points -->
+  <path d="M256 76 L288 224 L256 198 L224 224 Z" fill="url(#gold)" stroke="#0f171d" stroke-width="6" stroke-linejoin="round" />
+  <path d="M256 436 L288 288 L256 314 L224 288 Z" fill="#a8813e" stroke="#0f171d" stroke-width="6" stroke-linejoin="round" />
+  <path d="M76 256 L224 224 L198 256 L224 288 Z" fill="#a8813e" stroke="#0f171d" stroke-width="6" stroke-linejoin="round" />
+  <path d="M436 256 L288 224 L314 256 L288 288 Z" fill="url(#gold)" stroke="#0f171d" stroke-width="6" stroke-linejoin="round" />
+  <!-- Diagonal minor points -->
+  <path d="M168 168 L236 226 L216 236 Z" fill="#e2be76" fill-opacity="0.65" />
+  <path d="M344 168 L276 226 L296 236 Z" fill="#e2be76" fill-opacity="0.65" />
+  <path d="M168 344 L236 286 L216 276 Z" fill="#c39749" fill-opacity="0.65" />
+  <path d="M344 344 L276 286 L296 276 Z" fill="#c39749" fill-opacity="0.65" />
+  <!-- Glowing Teal Wayfinder Core -->
+  <circle cx="256" cy="256" r="36" fill="url(#core)" stroke="#0f171d" stroke-width="7" />
+  <circle cx="248" cy="248" r="10" fill="#ffffff" fill-opacity="0.88" />
+</svg>

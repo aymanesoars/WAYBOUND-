@@ -1,0 +1,6 @@
+{
+  "name": "WAYBOUND",
+  "description": "A playable 3D fantasy adventure game built with Three.js and React. Explore a sunlit island, talk to Elder Rowan, collect Wayshards, and awaken the Sunstone Shrine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
