@@ -7,7 +7,6 @@ import {
   type ActionBindingId,
   type GameSettings,
 } from '../game/settings';
-import { PWAInstallButton } from './PWAInstallButton';
 
 interface SettingsModalProps {
   settings: GameSettings;
@@ -278,16 +277,13 @@ export function SettingsModal({
         </div>
 
         <div className="mt-6 pt-4 border-t border-[#e2c892]/20 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap items-center gap-3">
-            <button
-              type="button"
-              onClick={() => onChange({ ...DEFAULT_SETTINGS, bindings: { ...DEFAULT_BINDINGS } })}
-              className="text-xs text-[#b4c4be] hover:text-[#f5ecd7] cursor-pointer"
-            >
-              Reset All Defaults
-            </button>
-            <PWAInstallButton variant="settings" />
-          </div>
+          <button
+            type="button"
+            onClick={() => onChange({ ...DEFAULT_SETTINGS, bindings: { ...DEFAULT_BINDINGS } })}
+            className="text-xs text-[#b4c4be] hover:text-[#f5ecd7] cursor-pointer"
+          >
+            Reset All Defaults
+          </button>
           <button
             type="button"
             onClick={onClose}

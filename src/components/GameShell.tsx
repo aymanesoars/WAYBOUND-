@@ -2,7 +2,6 @@ import { formatTime } from '../game/gameState';
 import { ALGORITHM_META } from '../game/pathfinding/algorithms';
 import type { HudSnapshot, PathfindingAlgorithmId, VictorySnapshot } from '../game/types';
 import { HAZARD_ZONES, PEACE_ISLAND, SEA_BRIDGES, SEA_ISLETS } from '../game/world/terrain';
-import { PWAInstallButton } from './PWAInstallButton';
 
 interface GameShellProps {
   hud: HudSnapshot;
@@ -347,7 +346,6 @@ export function GameShell({
               >
                 Settings
               </button>
-              <PWAInstallButton variant="title" />
             </div>
           </div>
           <div className="relative z-10 text-xs sm:text-sm text-[#e6dfd0]/90 hud-text-shadow">
